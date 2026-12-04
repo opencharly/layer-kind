@@ -48,8 +48,7 @@ A `kindcluster:` template then provisions a cluster (engine / `node_image` /
 - `charly.yml` — the `kind:` candy entity (the `KIND_VERSION` var, the
   `kind-engine-prepare` script step, the `check:` assertions, and the embedded
   `kind-skill:` skill entity).
-- `CHANGELOG/` — per-CalVer release history.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
